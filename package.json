@@ -1,0 +1,21 @@
+{
+  "name": "webpack-learn",
+  "version": "1.0.0",
+  "description": "从零实现 Webpack 5 来学习其原理",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["webpack", "bundler", "learning"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@babel/parser": "^7.23.0",
+    "@babel/traverse": "^7.23.0",
+    "@babel/core": "^7.23.0",
+    "@babel/types": "^7.23.0",
+    "@babel/generator": "^7.23.0",
+    "tapable": "^2.2.1"
+  }
+}
+
